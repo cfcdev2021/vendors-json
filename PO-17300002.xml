@@ -1,0 +1,1978 @@
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice</id>
+    <title type="text">A_SupplierInvoice</title>
+    <updated>2026-03-13T20:34:37Z</updated>
+    <author>
+        <name/>
+    </author>
+    <link href="A_SupplierInvoice" rel="self" title="A_SupplierInvoice"/>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000031',FiscalYear='2017',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000031',FiscalYear='2017',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000031',FiscalYear='2017',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000031',FiscalYear='2017',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100000031</d:SupplierInvoice>
+                                <d:FiscalYear>2017</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500000031</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument></d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>0000</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>0</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>7700000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>54.60</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>PC</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>ST</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>PCE</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>4</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>PC</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>ST</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>PCE</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>4</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>5</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100000031</d:SupplierInvoice>
+                <d:FiscalYear>2017</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2017-10-17T00:00:00</d:DocumentDate>
+                <d:PostingDate>2017-10-17T00:00:00</d:PostingDate>
+                <d:CreationDate>2017-10-17T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>V17101701</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>54.60</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2017-10-31T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate m:null="true"/>
+                <d:TaxFulfillmentDate m:null="true"/>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner></d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply></d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000376',FiscalYear='2019',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000376',FiscalYear='2019',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000376',FiscalYear='2019',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000376',FiscalYear='2019',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100000376</d:SupplierInvoice>
+                                <d:FiscalYear>2019</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500000497</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument></d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>0000</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>0</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>CA00000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>10000.00</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>EA</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>EA</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>EA</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>100</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>EA</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>EA</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>EA</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>100</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100000376</d:SupplierInvoice>
+                <d:FiscalYear>2019</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2019-10-16T00:00:00</d:DocumentDate>
+                <d:PostingDate>2019-10-16T00:00:00</d:PostingDate>
+                <d:CreationDate>2019-10-16T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>4500000497</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>10600.00</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2019-10-31T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate m:null="true"/>
+                <d:TaxFulfillmentDate m:null="true"/>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner></d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply></d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000217',FiscalYear='2018',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000217',FiscalYear='2018',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000217',FiscalYear='2018',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000217',FiscalYear='2018',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100000217</d:SupplierInvoice>
+                                <d:FiscalYear>2018</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500000209</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument></d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>0000</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>0</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>CA00000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>10000.00</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>EA</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>EA</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>EA</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>100</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>EA</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>EA</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>EA</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>100</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100000217</d:SupplierInvoice>
+                <d:FiscalYear>2018</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2018-10-18T00:00:00</d:DocumentDate>
+                <d:PostingDate>2018-10-18T00:00:00</d:PostingDate>
+                <d:CreationDate>2018-10-18T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>03111978</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>10600.00</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2018-10-31T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate>2018-10-18T00:00:00</d:TaxReportingDate>
+                <d:TaxFulfillmentDate m:null="true"/>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin>A</d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner></d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply></d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000826',FiscalYear='2020',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000826',FiscalYear='2020',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000826',FiscalYear='2020',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000826',FiscalYear='2020',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100000826</d:SupplierInvoice>
+                                <d:FiscalYear>2020</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500001005</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument></d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>0000</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>0</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>CA00000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>150.00</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>EA</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>EA</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>EA</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>150</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>EA</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>EA</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>EA</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>150</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100000826</d:SupplierInvoice>
+                <d:FiscalYear>2020</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2020-11-18T00:00:00</d:DocumentDate>
+                <d:PostingDate>2020-11-18T00:00:00</d:PostingDate>
+                <d:CreationDate>2020-11-18T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>300</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>159.00</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2020-11-30T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate m:null="true"/>
+                <d:TaxFulfillmentDate m:null="true"/>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner></d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply></d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000969',FiscalYear='2021',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000969',FiscalYear='2021',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000969',FiscalYear='2021',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000969',FiscalYear='2021',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100000969</d:SupplierInvoice>
+                                <d:FiscalYear>2021</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500001186</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument></d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>0000</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>0</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>V1</d:TaxCode>
+                                <d:TaxJurisdiction>CA00000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>10.00</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>EA</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>EA</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>EA</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>10</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>EA</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>EA</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>EA</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>10</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100000969</d:SupplierInvoice>
+                <d:FiscalYear>2021</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2021-10-28T00:00:00</d:DocumentDate>
+                <d:PostingDate>2021-10-28T00:00:00</d:PostingDate>
+                <d:CreationDate>2021-10-28T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>1234</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>10.00</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2021-10-31T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate>2021-10-28T00:00:00</d:TaxReportingDate>
+                <d:TaxFulfillmentDate>2021-10-28T00:00:00</d:TaxFulfillmentDate>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner>17300002</d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply>CA</d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000997',FiscalYear='2021',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000997',FiscalYear='2021',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000997',FiscalYear='2021',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100000997',FiscalYear='2021',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100000997</d:SupplierInvoice>
+                                <d:FiscalYear>2021</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500001267</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument>5000001786</d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>2021</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>1</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>7700000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>1000.00</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>PC</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>ST</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>PCE</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>20</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>PC</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>ST</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>PCE</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>20</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100000997</d:SupplierInvoice>
+                <d:FiscalYear>2021</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2021-11-17T00:00:00</d:DocumentDate>
+                <d:PostingDate>2021-11-17T00:00:00</d:PostingDate>
+                <d:CreationDate>2021-11-17T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>17300001</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>1000.00</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2021-11-30T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>false</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate>2021-11-17T00:00:00</d:TaxReportingDate>
+                <d:TaxFulfillmentDate>2021-11-17T00:00:00</d:TaxFulfillmentDate>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner></d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply></d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001011',FiscalYear='2021',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001011',FiscalYear='2021',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001011',FiscalYear='2021',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001011',FiscalYear='2021',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100001011</d:SupplierInvoice>
+                                <d:FiscalYear>2021</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500001272</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument>5000001791</d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>2021</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>1</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>7700000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>275.40</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>PC</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>ST</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>PCE</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>20</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>PC</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>ST</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>PCE</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>20</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100001011</d:SupplierInvoice>
+                <d:FiscalYear>2021</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2021-11-18T00:00:00</d:DocumentDate>
+                <d:PostingDate>2021-11-18T00:00:00</d:PostingDate>
+                <d:CreationDate>2021-11-18T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>86879</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>275.40</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2021-11-30T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate>2021-11-18T00:00:00</d:TaxReportingDate>
+                <d:TaxFulfillmentDate>2021-11-18T00:00:00</d:TaxFulfillmentDate>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner>17300002</d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply>CA</d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001012',FiscalYear='2021',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001012',FiscalYear='2021',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001012',FiscalYear='2021',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001012',FiscalYear='2021',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100001012</d:SupplierInvoice>
+                                <d:FiscalYear>2021</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500001274</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument>5000001792</d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>2021</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>1</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>7700000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>350.00</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>PC</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>ST</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>PCE</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>10</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>PC</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>ST</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>PCE</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>10</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100001012</d:SupplierInvoice>
+                <d:FiscalYear>2021</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2021-11-18T00:00:00</d:DocumentDate>
+                <d:PostingDate>2021-11-18T00:00:00</d:PostingDate>
+                <d:CreationDate>2021-11-18T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>14242</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>350.00</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2021-11-30T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate>2021-11-18T00:00:00</d:TaxReportingDate>
+                <d:TaxFulfillmentDate>2021-11-18T00:00:00</d:TaxFulfillmentDate>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner>17300002</d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply>CA</d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001103',FiscalYear='2022',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001103',FiscalYear='2022',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001103',FiscalYear='2022',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001103',FiscalYear='2022',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100001103</d:SupplierInvoice>
+                                <d:FiscalYear>2022</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500001382</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument></d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>0000</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>0</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>CA00000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>0.00</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>PC</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>ST</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>PCE</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>1</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>PC</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>ST</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>PCE</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>1</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100001103</d:SupplierInvoice>
+                <d:FiscalYear>2022</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2022-10-29T00:00:00</d:DocumentDate>
+                <d:PostingDate>2022-10-29T00:00:00</d:PostingDate>
+                <d:CreationDate>2022-10-29T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>17300002</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>0.00</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2022-10-31T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate>2022-10-29T00:00:00</d:TaxReportingDate>
+                <d:TaxFulfillmentDate>2022-10-29T00:00:00</d:TaxFulfillmentDate>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner>17300001</d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply>CA</d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001104',FiscalYear='2022',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001104',FiscalYear='2022',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001104',FiscalYear='2022',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001104',FiscalYear='2022',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100001104</d:SupplierInvoice>
+                                <d:FiscalYear>2022</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500001423</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument></d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>0000</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>0</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>7700000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>127.40</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>PC</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>ST</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>PCE</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>10</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>PC</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>ST</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>PCE</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>10</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>5</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100001104</d:SupplierInvoice>
+                <d:FiscalYear>2022</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2022-11-03T00:00:00</d:DocumentDate>
+                <d:PostingDate>2022-11-03T00:00:00</d:PostingDate>
+                <d:CreationDate>2022-11-03T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty> 4500001423</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>127.40</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2022-11-30T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate>2022-11-03T00:00:00</d:TaxReportingDate>
+                <d:TaxFulfillmentDate>2022-11-03T00:00:00</d:TaxFulfillmentDate>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner>17300002</d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply>CA</d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+    <entry>
+        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')</id>
+        <title type="text">A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')</title>
+        <updated>2026-03-13T20:34:37Z</updated>
+        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')" rel="self" title="A_SupplierInvoiceType"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SelectedDeliveryNotes" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedDeliveryNotes" type="application/atom+xml;type=feed" title="to_SelectedDeliveryNotes"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SelectedPurchaseOrders" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedPurchaseOrders" type="application/atom+xml;type=feed" title="to_SelectedPurchaseOrders">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SelectedPurchaseOrders</id>
+                    <title type="text">A_SuplrInvcSeldPurgDocument</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SelectedPurchaseOrders" rel="self" title="A_SuplrInvcSeldPurgDocument"/>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SelectedServiceEntrySheets" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SelectedServiceEntrySheets" type="application/atom+xml;type=feed" title="to_SelectedServiceEntrySheets"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvcItemAsset" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemAsset" type="application/atom+xml;type=feed" title="to_SuplrInvcItemAsset"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvcItemMaterial" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemMaterial" type="application/atom+xml;type=feed" title="to_SuplrInvcItemMaterial"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvcItemPurOrdRef" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvcItemPurOrdRef" type="application/atom+xml;type=feed" title="to_SuplrInvcItemPurOrdRef">
+            <m:inline>
+                <feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/">
+                    <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvcItemPurOrdRef</id>
+                    <title type="text">A_SuplrInvcItemPurOrdRef</title>
+                    <updated>2026-03-13T20:34:37Z</updated>
+                    <author>
+                        <name/>
+                    </author>
+                    <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvcItemPurOrdRef" rel="self" title="A_SuplrInvcItemPurOrdRef"/>
+                    <entry>
+                        <id>https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001306',FiscalYear='2023',SupplierInvoiceItem='1')</id>
+                        <title type="text">A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001306',FiscalYear='2023',SupplierInvoiceItem='1')</title>
+                        <updated>2026-03-13T20:34:37Z</updated>
+                        <category term="API_SUPPLIERINVOICE_PROCESS_SRV.A_SuplrInvcItemPurOrdRefType" scheme="http://schemas.microsoft.com/ado/2007/08/dataservices/scheme"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001306',FiscalYear='2023',SupplierInvoiceItem='1')" rel="self" title="A_SuplrInvcItemPurOrdRefType"/>
+                        <link href="A_SuplrInvcItemPurOrdRef(SupplierInvoice='5100001306',FiscalYear='2023',SupplierInvoiceItem='1')/to_SupplierInvoiceItmAcctAssgmt" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItmAcctAssgmt" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItmAcctAssgmt"/>
+                        <content type="application/xml">
+                            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                                <d:SupplierInvoice>5100001306</d:SupplierInvoice>
+                                <d:FiscalYear>2023</d:FiscalYear>
+                                <d:SupplierInvoiceItem>1</d:SupplierInvoiceItem>
+                                <d:PurchaseOrder>4500001762</d:PurchaseOrder>
+                                <d:PurchaseOrderItem>10</d:PurchaseOrderItem>
+                                <d:Plant>1710</d:Plant>
+                                <d:ReferenceDocument></d:ReferenceDocument>
+                                <d:ReferenceDocumentFiscalYear>0000</d:ReferenceDocumentFiscalYear>
+                                <d:ReferenceDocumentItem>0</d:ReferenceDocumentItem>
+                                <d:IsSubsequentDebitCredit></d:IsSubsequentDebitCredit>
+                                <d:TaxCode>I1</d:TaxCode>
+                                <d:TaxJurisdiction>CA00000000</d:TaxJurisdiction>
+                                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                                <d:SupplierInvoiceItemAmount>10.00</d:SupplierInvoiceItemAmount>
+                                <d:PurchaseOrderQuantityUnit>EA</d:PurchaseOrderQuantityUnit>
+                                <d:PurchaseOrderQtyUnitSAPCode>EA</d:PurchaseOrderQtyUnitSAPCode>
+                                <d:PurchaseOrderQtyUnitISOCode>EA</d:PurchaseOrderQtyUnitISOCode>
+                                <d:QuantityInPurchaseOrderUnit>1</d:QuantityInPurchaseOrderUnit>
+                                <d:PurchaseOrderPriceUnit>EA</d:PurchaseOrderPriceUnit>
+                                <d:PurchaseOrderPriceUnitSAPCode>EA</d:PurchaseOrderPriceUnitSAPCode>
+                                <d:PurchaseOrderPriceUnitISOCode>EA</d:PurchaseOrderPriceUnitISOCode>
+                                <d:QtyInPurchaseOrderPriceUnit>1</d:QtyInPurchaseOrderPriceUnit>
+                                <d:SuplrInvcDeliveryCostCndnType></d:SuplrInvcDeliveryCostCndnType>
+                                <d:SuplrInvcDeliveryCostCndnStep>0</d:SuplrInvcDeliveryCostCndnStep>
+                                <d:SuplrInvcDeliveryCostCndnCount>0</d:SuplrInvcDeliveryCostCndnCount>
+                                <d:SupplierInvoiceItemText></d:SupplierInvoiceItemText>
+                                <d:FreightSupplier></d:FreightSupplier>
+                                <d:IsNotCashDiscountLiable>false</d:IsNotCashDiscountLiable>
+                                <d:PurchasingDocumentItemCategory>0</d:PurchasingDocumentItemCategory>
+                                <d:ProductType>1</d:ProductType>
+                                <d:RetentionAmountInDocCurrency>0.00</d:RetentionAmountInDocCurrency>
+                                <d:RetentionPercentage>0.00</d:RetentionPercentage>
+                                <d:RetentionDueDate m:null="true"/>
+                                <d:SuplrInvcItmIsNotRlvtForRtntn>false</d:SuplrInvcItmIsNotRlvtForRtntn>
+                                <d:ServiceEntrySheet></d:ServiceEntrySheet>
+                                <d:ServiceEntrySheetItem>0</d:ServiceEntrySheetItem>
+                                <d:TaxCountry></d:TaxCountry>
+                                <d:IsFinallyInvoiced>false</d:IsFinallyInvoiced>
+                                <d:TaxDeterminationDate m:null="true"/>
+                                <d:IN_HSNOrSACCode></d:IN_HSNOrSACCode>
+                                <d:IN_CustomDutyAssessableValue>0.00</d:IN_CustomDutyAssessableValue>
+                            </m:properties>
+                        </content>
+                    </entry>
+                </feed>
+            </m:inline>
+        </link>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvoiceAdditionalData" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SuplrInvoiceAdditionalData" type="application/atom+xml;type=entry" title="to_SuplrInvoiceAdditionalData"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SupplierInvoiceItemGLAcct" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceItemGLAcct" type="application/atom+xml;type=feed" title="to_SupplierInvoiceItemGLAcct"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SupplierInvoiceTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceTax"/>
+        <link href="A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SupplierInvoiceWhldgTax" rel="http://schemas.microsoft.com/ado/2007/08/dataservices/related/to_SupplierInvoiceWhldgTax" type="application/atom+xml;type=feed" title="to_SupplierInvoiceWhldgTax"/>
+        <content type="application/xml">
+            <m:properties xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices">
+                <d:SupplierInvoice>5100001306</d:SupplierInvoice>
+                <d:FiscalYear>2023</d:FiscalYear>
+                <d:CompanyCode>1710</d:CompanyCode>
+                <d:DocumentDate>2023-11-06T00:00:00</d:DocumentDate>
+                <d:PostingDate>2023-11-06T00:00:00</d:PostingDate>
+                <d:CreationDate>2023-11-06T00:00:00</d:CreationDate>
+                <d:SupplierInvoiceIDByInvcgParty>XXX</d:SupplierInvoiceIDByInvcgParty>
+                <d:InvoicingParty>17300002</d:InvoicingParty>
+                <d:DocumentCurrency>USD</d:DocumentCurrency>
+                <d:InvoiceGrossAmount>10.60</d:InvoiceGrossAmount>
+                <d:UnplannedDeliveryCost>0.00</d:UnplannedDeliveryCost>
+                <d:DocumentHeaderText></d:DocumentHeaderText>
+                <d:ManualCashDiscount>0.00</d:ManualCashDiscount>
+                <d:PaymentTerms></d:PaymentTerms>
+                <d:DueCalculationBaseDate>2023-11-30T00:00:00</d:DueCalculationBaseDate>
+                <d:CashDiscount1Percent>0.000</d:CashDiscount1Percent>
+                <d:CashDiscount1Days>0</d:CashDiscount1Days>
+                <d:CashDiscount2Percent>0.000</d:CashDiscount2Percent>
+                <d:CashDiscount2Days>0</d:CashDiscount2Days>
+                <d:NetPaymentDays>0</d:NetPaymentDays>
+                <d:PaymentBlockingReason></d:PaymentBlockingReason>
+                <d:AccountingDocumentType>RE</d:AccountingDocumentType>
+                <d:BPBankAccountInternalID></d:BPBankAccountInternalID>
+                <d:SupplierInvoiceStatus>5</d:SupplierInvoiceStatus>
+                <d:IndirectQuotedExchangeRate>0.00000</d:IndirectQuotedExchangeRate>
+                <d:DirectQuotedExchangeRate>1.00000</d:DirectQuotedExchangeRate>
+                <d:StateCentralBankPaymentReason></d:StateCentralBankPaymentReason>
+                <d:SupplyingCountry></d:SupplyingCountry>
+                <d:PaymentMethod></d:PaymentMethod>
+                <d:PaymentMethodSupplement></d:PaymentMethodSupplement>
+                <d:PaymentReference></d:PaymentReference>
+                <d:InvoiceReference></d:InvoiceReference>
+                <d:InvoiceReferenceFiscalYear>0000</d:InvoiceReferenceFiscalYear>
+                <d:FixedCashDiscount></d:FixedCashDiscount>
+                <d:UnplannedDeliveryCostTaxCode></d:UnplannedDeliveryCostTaxCode>
+                <d:UnplndDelivCostTaxJurisdiction></d:UnplndDelivCostTaxJurisdiction>
+                <d:UnplndDeliveryCostTaxCountry></d:UnplndDeliveryCostTaxCountry>
+                <d:AssignmentReference></d:AssignmentReference>
+                <d:SupplierPostingLineItemText></d:SupplierPostingLineItemText>
+                <d:TaxIsCalculatedAutomatically>true</d:TaxIsCalculatedAutomatically>
+                <d:BusinessPlace></d:BusinessPlace>
+                <d:BusinessSectionCode></d:BusinessSectionCode>
+                <d:BusinessArea></d:BusinessArea>
+                <d:SuplrInvcIsCapitalGoodsRelated>false</d:SuplrInvcIsCapitalGoodsRelated>
+                <d:SupplierInvoiceIsCreditMemo></d:SupplierInvoiceIsCreditMemo>
+                <d:PaytSlipWthRefSubscriber></d:PaytSlipWthRefSubscriber>
+                <d:PaytSlipWthRefCheckDigit></d:PaytSlipWthRefCheckDigit>
+                <d:PaytSlipWthRefReference></d:PaytSlipWthRefReference>
+                <d:TaxDeterminationDate m:null="true"/>
+                <d:TaxReportingDate>2023-11-06T00:00:00</d:TaxReportingDate>
+                <d:TaxFulfillmentDate>2023-11-06T00:00:00</d:TaxFulfillmentDate>
+                <d:InvoiceReceiptDate m:null="true"/>
+                <d:DeliveryOfGoodsReportingCntry></d:DeliveryOfGoodsReportingCntry>
+                <d:SupplierVATRegistration></d:SupplierVATRegistration>
+                <d:IsEUTriangularDeal>false</d:IsEUTriangularDeal>
+                <d:SuplrInvcDebitCrdtCodeDelivery></d:SuplrInvcDebitCrdtCodeDelivery>
+                <d:SuplrInvcDebitCrdtCodeReturns></d:SuplrInvcDebitCrdtCodeReturns>
+                <d:RetentionDueDate m:null="true"/>
+                <d:PaymentReason></d:PaymentReason>
+                <d:HouseBank></d:HouseBank>
+                <d:HouseBankAccount></d:HouseBankAccount>
+                <d:SupplierInvoiceOrigin></d:SupplierInvoiceOrigin>
+                <d:ReverseDocument></d:ReverseDocument>
+                <d:ReverseDocumentFiscalYear>0000</d:ReverseDocumentFiscalYear>
+                <d:IsReversal>false</d:IsReversal>
+                <d:IsReversed>false</d:IsReversed>
+                <d:IN_GSTPartner>17300002</d:IN_GSTPartner>
+                <d:IN_GSTPlaceOfSupply>CA</d:IN_GSTPlaceOfSupply>
+                <d:IN_InvoiceReferenceNumber></d:IN_InvoiceReferenceNumber>
+                <d:JrnlEntryCntrySpecificRef1></d:JrnlEntryCntrySpecificRef1>
+                <d:JrnlEntryCntrySpecificDate1 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef2></d:JrnlEntryCntrySpecificRef2>
+                <d:JrnlEntryCntrySpecificDate2 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef3></d:JrnlEntryCntrySpecificRef3>
+                <d:JrnlEntryCntrySpecificDate3 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef4></d:JrnlEntryCntrySpecificRef4>
+                <d:JrnlEntryCntrySpecificDate4 m:null="true"/>
+                <d:JrnlEntryCntrySpecificRef5></d:JrnlEntryCntrySpecificRef5>
+                <d:JrnlEntryCntrySpecificDate5 m:null="true"/>
+                <d:JrnlEntryCntrySpecificBP1></d:JrnlEntryCntrySpecificBP1>
+                <d:JrnlEntryCntrySpecificBP2></d:JrnlEntryCntrySpecificBP2>
+            </m:properties>
+        </content>
+    </entry>
+</feed>

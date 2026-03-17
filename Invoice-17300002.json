@@ -1,0 +1,1524 @@
+{
+    "d": {
+        "results": [
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100000031",
+                "FiscalYear": "2017",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1508198400000)/",
+                "PostingDate": "/Date(1508198400000)/",
+                "CreationDate": "/Date(1508198400000)/",
+                "SupplierInvoiceIDByInvcgParty": "V17101701",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "54.60",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1509408000000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": null,
+                "TaxFulfillmentDate": null,
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "",
+                "IN_GSTPlaceOfSupply": "",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000031',FiscalYear='2017')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100000376",
+                "FiscalYear": "2019",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1571184000000)/",
+                "PostingDate": "/Date(1571184000000)/",
+                "CreationDate": "/Date(1571184000000)/",
+                "SupplierInvoiceIDByInvcgParty": "4500000497",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "10600.00",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1572480000000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": null,
+                "TaxFulfillmentDate": null,
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "",
+                "IN_GSTPlaceOfSupply": "",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000376',FiscalYear='2019')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100000217",
+                "FiscalYear": "2018",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1539820800000)/",
+                "PostingDate": "/Date(1539820800000)/",
+                "CreationDate": "/Date(1539820800000)/",
+                "SupplierInvoiceIDByInvcgParty": "03111978",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "10600.00",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1540944000000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": "/Date(1539820800000)/",
+                "TaxFulfillmentDate": null,
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "A",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "",
+                "IN_GSTPlaceOfSupply": "",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000217',FiscalYear='2018')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100000826",
+                "FiscalYear": "2020",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1605657600000)/",
+                "PostingDate": "/Date(1605657600000)/",
+                "CreationDate": "/Date(1605657600000)/",
+                "SupplierInvoiceIDByInvcgParty": "300",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "159.00",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1606694400000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": null,
+                "TaxFulfillmentDate": null,
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "",
+                "IN_GSTPlaceOfSupply": "",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000826',FiscalYear='2020')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100000969",
+                "FiscalYear": "2021",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1635379200000)/",
+                "PostingDate": "/Date(1635379200000)/",
+                "CreationDate": "/Date(1635379200000)/",
+                "SupplierInvoiceIDByInvcgParty": "1234",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "10.00",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1635638400000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": "/Date(1635379200000)/",
+                "TaxFulfillmentDate": "/Date(1635379200000)/",
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "17300002",
+                "IN_GSTPlaceOfSupply": "CA",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000969',FiscalYear='2021')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100000997",
+                "FiscalYear": "2021",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1637107200000)/",
+                "PostingDate": "/Date(1637107200000)/",
+                "CreationDate": "/Date(1637107200000)/",
+                "SupplierInvoiceIDByInvcgParty": "17300001",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "1000.00",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1638230400000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": false,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": "/Date(1637107200000)/",
+                "TaxFulfillmentDate": "/Date(1637107200000)/",
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "",
+                "IN_GSTPlaceOfSupply": "",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100000997',FiscalYear='2021')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100001011",
+                "FiscalYear": "2021",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1637193600000)/",
+                "PostingDate": "/Date(1637193600000)/",
+                "CreationDate": "/Date(1637193600000)/",
+                "SupplierInvoiceIDByInvcgParty": "86879",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "275.40",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1638230400000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": "/Date(1637193600000)/",
+                "TaxFulfillmentDate": "/Date(1637193600000)/",
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "17300002",
+                "IN_GSTPlaceOfSupply": "CA",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001011',FiscalYear='2021')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100001012",
+                "FiscalYear": "2021",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1637193600000)/",
+                "PostingDate": "/Date(1637193600000)/",
+                "CreationDate": "/Date(1637193600000)/",
+                "SupplierInvoiceIDByInvcgParty": "14242",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "350.00",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1638230400000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": "/Date(1637193600000)/",
+                "TaxFulfillmentDate": "/Date(1637193600000)/",
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "17300002",
+                "IN_GSTPlaceOfSupply": "CA",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001012',FiscalYear='2021')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100001103",
+                "FiscalYear": "2022",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1667001600000)/",
+                "PostingDate": "/Date(1667001600000)/",
+                "CreationDate": "/Date(1667001600000)/",
+                "SupplierInvoiceIDByInvcgParty": "17300002",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "0.00",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1667174400000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": "/Date(1667001600000)/",
+                "TaxFulfillmentDate": "/Date(1667001600000)/",
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "17300001",
+                "IN_GSTPlaceOfSupply": "CA",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001103',FiscalYear='2022')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100001104",
+                "FiscalYear": "2022",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1667433600000)/",
+                "PostingDate": "/Date(1667433600000)/",
+                "CreationDate": "/Date(1667433600000)/",
+                "SupplierInvoiceIDByInvcgParty": " 4500001423",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "127.40",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1669766400000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": "/Date(1667433600000)/",
+                "TaxFulfillmentDate": "/Date(1667433600000)/",
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "17300002",
+                "IN_GSTPlaceOfSupply": "CA",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001104',FiscalYear='2022')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            },
+            {
+                "__metadata": {
+                    "id": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')",
+                    "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')",
+                    "type": "API_SUPPLIERINVOICE_PROCESS_SRV.A_SupplierInvoiceType"
+                },
+                "SupplierInvoice": "5100001306",
+                "FiscalYear": "2023",
+                "CompanyCode": "1710",
+                "DocumentDate": "/Date(1699228800000)/",
+                "PostingDate": "/Date(1699228800000)/",
+                "CreationDate": "/Date(1699228800000)/",
+                "SupplierInvoiceIDByInvcgParty": "XXX",
+                "InvoicingParty": "17300002",
+                "DocumentCurrency": "USD",
+                "InvoiceGrossAmount": "10.60",
+                "UnplannedDeliveryCost": "0.00",
+                "DocumentHeaderText": "",
+                "ManualCashDiscount": "0.00",
+                "PaymentTerms": "",
+                "DueCalculationBaseDate": "/Date(1701302400000)/",
+                "CashDiscount1Percent": "0.000",
+                "CashDiscount1Days": "0",
+                "CashDiscount2Percent": "0.000",
+                "CashDiscount2Days": "0",
+                "NetPaymentDays": "0",
+                "PaymentBlockingReason": "",
+                "AccountingDocumentType": "RE",
+                "BPBankAccountInternalID": "",
+                "SupplierInvoiceStatus": "5",
+                "IndirectQuotedExchangeRate": "0.00000",
+                "DirectQuotedExchangeRate": "1.00000",
+                "StateCentralBankPaymentReason": "",
+                "SupplyingCountry": "",
+                "PaymentMethod": "",
+                "PaymentMethodSupplement": "",
+                "PaymentReference": "",
+                "InvoiceReference": "",
+                "InvoiceReferenceFiscalYear": "0000",
+                "FixedCashDiscount": "",
+                "UnplannedDeliveryCostTaxCode": "",
+                "UnplndDelivCostTaxJurisdiction": "",
+                "UnplndDeliveryCostTaxCountry": "",
+                "AssignmentReference": "",
+                "SupplierPostingLineItemText": "",
+                "TaxIsCalculatedAutomatically": true,
+                "BusinessPlace": "",
+                "BusinessSectionCode": "",
+                "BusinessArea": "",
+                "SuplrInvcIsCapitalGoodsRelated": false,
+                "SupplierInvoiceIsCreditMemo": "",
+                "PaytSlipWthRefSubscriber": "",
+                "PaytSlipWthRefCheckDigit": "",
+                "PaytSlipWthRefReference": "",
+                "TaxDeterminationDate": null,
+                "TaxReportingDate": "/Date(1699228800000)/",
+                "TaxFulfillmentDate": "/Date(1699228800000)/",
+                "InvoiceReceiptDate": null,
+                "DeliveryOfGoodsReportingCntry": "",
+                "SupplierVATRegistration": "",
+                "IsEUTriangularDeal": false,
+                "SuplrInvcDebitCrdtCodeDelivery": "",
+                "SuplrInvcDebitCrdtCodeReturns": "",
+                "RetentionDueDate": null,
+                "PaymentReason": "",
+                "HouseBank": "",
+                "HouseBankAccount": "",
+                "SupplierInvoiceOrigin": "",
+                "ReverseDocument": "",
+                "ReverseDocumentFiscalYear": "0000",
+                "IsReversal": false,
+                "IsReversed": false,
+                "IN_GSTPartner": "17300002",
+                "IN_GSTPlaceOfSupply": "CA",
+                "IN_InvoiceReferenceNumber": "",
+                "JrnlEntryCntrySpecificRef1": "",
+                "JrnlEntryCntrySpecificDate1": null,
+                "JrnlEntryCntrySpecificRef2": "",
+                "JrnlEntryCntrySpecificDate2": null,
+                "JrnlEntryCntrySpecificRef3": "",
+                "JrnlEntryCntrySpecificDate3": null,
+                "JrnlEntryCntrySpecificRef4": "",
+                "JrnlEntryCntrySpecificDate4": null,
+                "JrnlEntryCntrySpecificRef5": "",
+                "JrnlEntryCntrySpecificDate5": null,
+                "JrnlEntryCntrySpecificBP1": "",
+                "JrnlEntryCntrySpecificBP2": "",
+                "to_SelectedDeliveryNotes": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SelectedDeliveryNotes"
+                    }
+                },
+                "to_SelectedPurchaseOrders": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SelectedPurchaseOrders"
+                    }
+                },
+                "to_SelectedServiceEntrySheets": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SelectedServiceEntrySheets"
+                    }
+                },
+                "to_SuplrInvcItemAsset": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvcItemAsset"
+                    }
+                },
+                "to_SuplrInvcItemMaterial": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvcItemMaterial"
+                    }
+                },
+                "to_SuplrInvcItemPurOrdRef": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvcItemPurOrdRef"
+                    }
+                },
+                "to_SuplrInvoiceAdditionalData": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SuplrInvoiceAdditionalData"
+                    }
+                },
+                "to_SupplierInvoiceItemGLAcct": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SupplierInvoiceItemGLAcct"
+                    }
+                },
+                "to_SupplierInvoiceTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SupplierInvoiceTax"
+                    }
+                },
+                "to_SupplierInvoiceWhldgTax": {
+                    "__deferred": {
+                        "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/API_SUPPLIERINVOICE_PROCESS_SRV/A_SupplierInvoice(SupplierInvoice='5100001306',FiscalYear='2023')/to_SupplierInvoiceWhldgTax"
+                    }
+                }
+            }
+        ]
+    }
+}

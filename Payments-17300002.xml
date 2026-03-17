@@ -1,0 +1,9 @@
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices" xml:base="https://18.215.66.158:44300/sap/opu/odata/sap/FAP_VENDOR_LINE_ITEMS_SRV/">
+    <id>https://18.215.66.158:44300/sap/opu/odata/sap/FAP_VENDOR_LINE_ITEMS_SRV/Items</id>
+    <title type="text">Items</title>
+    <updated>2026-03-13T20:57:14Z</updated>
+    <author>
+        <name/>
+    </author>
+    <link href="Items" rel="self" title="Items"/>
+</feed>
