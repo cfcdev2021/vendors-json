@@ -7,7 +7,7 @@
                     "uri": "https://18.215.66.158:44300/sap/opu/odata/sap/FAC_GRIR_ANALYSIS_SRV/C_GRIRProcessDigest('.1~1710.2~2020.3~5100000404.4~000003')",
                     "type": "FAC_GRIR_ANALYSIS_SRV.C_GRIRProcessDigestType"
                 },
-                "ID": ".1~1710.2~2020.3~5100000404.4~00000",
+                "ID": ".1~1710.2~2020.3~5100000404.4~000003",
                 "CompanyCode": "1710",
                 "FiscalYear": "2020",
                 "AccountingDocument": "5100000404",
